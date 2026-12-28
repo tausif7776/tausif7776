@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title">
+  <title id="title">Md Tausif Raza | Java Full Stack Developer</title>
+  <defs>
+    <radialGradient id="night" cx="78%" cy="62%" r="78%">
+      <stop stop-color="#16436a"/><stop offset=".54" stop-color="#0c1e38"/><stop offset="1" stop-color="#091427"/>
+    </radialGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#235d73"/><stop offset=".5" stop-color="#132c50"/><stop offset="1" stop-color="#255887"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#88ddee" opacity=".25"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#night)"/>
+  <path fill="url(#dots)" d="M640 0h536q24 0 24 24v292q0 24-24 24H640Z"/>
+  <g fill="none" stroke="#4bb8cb" stroke-width="2" opacity=".58">
+    <path d="M654 180h63l104-52M685 66h48l80 40M990 139l90-45h120M984 195l116 58h100M751 280l80-40M1060 172h68l77-39"/>
+    <path d="M726 210l189 95 189-95M732 128l183-92 183 92" stroke-dasharray="5 8"/>
+  </g>
+  <g fill="#62eed9">
+    <circle cx="654" cy="180" r="5"/><circle cx="751" cy="280" r="5"/><circle cx="1080" cy="94" r="5"/><circle cx="1128" cy="172" r="5"/>
+  </g>
+  <g fill="#ffab71"><circle cx="685" cy="66" r="5"/><circle cx="1100" cy="253" r="5"/></g>
+  <g>
+    <g transform="translate(915 214)" stroke="#a99aff" stroke-width="2" stroke-linejoin="round">
+      <path d="M-130 0v14q0 6 9 10L-12 79q12 6 24 0l109-55q9-4 9-10V0Z" fill="#112643"/>
+      <path d="M-122 -9l110-55q12-6 24 0L122-9q18 9 0 18L12 64q-12 6-24 0L-122 9q-18-9 0-18Z" fill="url(#plate)"/>
+      <path d="M-103 26l26 13m7 3 7 3" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(915 160)" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round">
+      <path d="M-130 0v14q0 6 9 10L-12 79q12 6 24 0l109-55q9-4 9-10V0Z" fill="#112643"/>
+      <path d="M-122 -9l110-55q12-6 24 0L122-9q18 9 0 18L12 64q-12 6-24 0L-122 9q-18-9 0-18Z" fill="url(#plate)"/>
+      <path d="M-103 26l26 13m7 3 7 3" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(915 106)" stroke="#5ef7df" stroke-width="2" stroke-linejoin="round">
+      <path d="M-130 0v14q0 6 9 10L-12 79q12 6 24 0l109-55q9-4 9-10V0Z" fill="#112643"/>
+      <path d="M-122 -9l110-55q12-6 24 0L122-9q18 9 0 18L12 64q-12 6-24 0L-122 9q-18-9 0-18Z" fill="url(#plate)"/>
+      <path d="M-103 26l26 13m7 3 7 3" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <path d="M880 92l-27 14 27 14m70-28 27 14-27 14m-23-36-24 44" fill="none" stroke="#a4fff1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <path d="M68 64l14 12-14 12m24 0h18" stroke="#63efda" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <text x="130" y="85" fill="#8bb8d9" font-family="monospace" font-size="25" letter-spacing="1.5">@tausif7776</text>
+    <text x="61" y="181" fill="#f4f9ff" font-size="78" font-weight="700" letter-spacing="-3">Md Tausif Raza<tspan fill="#63efda">.</tspan></text>
+    <text x="66" y="242" fill="#63efda" font-size="39" font-weight="600">Java Full Stack Developer</text>
+    <path d="M68 283h85" stroke="#63efda" stroke-width="5"/><path d="M161 283h35" stroke="#819cff" stroke-width="5"/><path d="M204 283h16" stroke="#ffab71" stroke-width="5"/>
+  </g>
+</svg>
